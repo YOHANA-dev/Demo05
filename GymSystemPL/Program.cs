@@ -6,16 +6,16 @@ using GymSystemDAL.Data.DataSeed;
 using GymSystemDAL.Repositories.Classes;
 using GymSystemDAL.Repositories.Interfaces;
 using Microsoft.EntityFrameworkCore;
-
+   
 namespace GymSystemPL
-{
+{  
     public class Program
     {
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            // Add services to the container.
+            
             builder.Services.AddControllersWithViews();
 
 
